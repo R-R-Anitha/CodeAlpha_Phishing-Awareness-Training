@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Awareness Training</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        .warning {
+            color: red;
+            font-weight: bold;
+        }
+        .quiz {
+            background: #eef2f3;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        .result {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🛡️ Phishing Awareness Training</h1>
+
+    <h2>What is Phishing?</h2>
+    <p>
+        Phishing is a cyber attack where attackers trick users into sharing
+        sensitive information like passwords, OTPs, or bank details.
+    </p>
+
+    <h2>Common Types of Phishing</h2>
+    <ul>
+        <li>Email Phishing</li>
+        <li>SMS Phishing (Smishing)</li>
+        <li>Voice Phishing (Vishing)</li>
+        <li>Fake Websites</li>
+        <li>Spear Phishing (Targeted attacks)</li>
+    </ul>
+
+    <h2>How to Identify Phishing Emails</h2>
+    <ul>
+        <li class="warning">Urgent or threatening messages</li>
+        <li>Unknown sender email address</li>
+        <li>Spelling and grammar mistakes</li>
+        <li>Suspicious links or attachments</li>
+    </ul>
+
+    <h2>How to Identify Fake Websites</h2>
+    <ul>
+        <li>Strange or misspelled URLs</li>
+        <li>No HTTPS security</li>
+        <li>Poor website design</li>
+        <li>Requests for sensitive information</li>
+    </ul>
+
+    <h2>Social Engineering Techniques</h2>
+    <ul>
+        <li>Fear (Your account is hacked!)</li>
+        <li>Urgency (Act immediately!)</li>
+        <li>Authority (Pretending as bank or company)</li>
+        <li>Trust (Pretending as friend or HR)</li>
+    </ul>
+
+    <h2>Best Practices to Stay Safe</h2>
+    <ul>
+        <li>Never share OTP or passwords</li>
+        <li>Verify sender identity</li>
+        <li>Enable two-factor authentication</li>
+        <li>Think before clicking links</li>
+    </ul>
+
+    <div class="quiz">
+        <h2>📝 Interactive Quiz</h2>
+
+        <p><strong>Q1:</strong> Which is a phishing sign?</p>
+        <input type="radio" name="q1" value="a"> Known sender<br>
+        <input type="radio" name="q1" value="b"> Urgent action required<br>
+        <input type="radio" name="q1" value="c"> Secure website<br><br>
+
+        <p><strong>Q2:</strong> Which URL is suspicious?</p>
+        <input type="radio" name="q2" value="a"> https://google.com<br>
+        <input type="radio" name="q2" value="b"> https://bankofindia.com<br>
+        <input type="radio" name="q2" value="c"> http://bank-login-verify.com<br><br>
+
+        <button onclick="checkAnswers()">Submit Quiz</button>
+
+        <div class="result" id="result"></div>
+    </div>
+</div>
+
+<script>
+function checkAnswers() {
+    let score = 0;
+
+    let q1 = document.querySelector('input[name="q1"]:checked');
+    let q2 = document.querySelector('input[name="q2"]:checked');
+
+    if (q1 && q1.value === "b") score++;
+    if (q2 && q2.value === "c") score++;
+
+    document.getElementById("result").innerText =
+        "Your Score: " + score + " / 2";
+}
+</script>
+
+</body>
+</html>
